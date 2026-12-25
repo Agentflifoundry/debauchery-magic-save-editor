@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://agentflifoundry.github.io/debauchery-magic-save-editor/sitemap.xml
